@@ -1,7 +1,7 @@
 # Phone Search
 
 Search every phone contact and message thread from a Cyber Engine Tweaks window, then open the thread or place the call, for Cyberpunk 2077. Single-player only.
-Version 1.0.1 | For game version 2.5 | Status: 1.0.1 in use in my game and working; 1.0.0 was used in game (a problem seen there led to 1.0.1), tested, not extensively
+Version 1.0.1 | For game version 2.5 | Status: in use in my game and working; tested, not extensively
 
 **Download:** [latest release](https://github.com/penicius-code/cp2077-phone-search/releases/latest) (zip; install steps below)
 

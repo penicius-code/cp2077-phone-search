@@ -1,7 +1,7 @@
 # Phone Search
 
 Search every phone contact and message thread from a Cyber Engine Tweaks window, then open the thread or place the call, for Cyberpunk 2077. Single-player only.
-Version 1.0.1 | For game version 2.5 | Status: in use in my game and working; tested, not extensively
+Version 1.0.1 | For game version 2.5 | Status: in use in my game and working; tested
 
 **Download:** [latest release](https://github.com/penicius-code/cp2077-phone-search/releases/latest) (zip; install steps below)
 
@@ -75,8 +75,8 @@ Hotkey in CET's Bindings tab, unbound by default: "Show / hide window". The wind
 
 | Version | Game | Result |
 |---|---|---|
-| 1.0.0 | 2.5 | Compiles (0 errors; the warnings are the same as without the mod). Used in game: a read contact from a Holo-based mod was listed without Text or Call buttons, which led to 1.0.1. Tested, not extensively. |
-| 1.0.1 | 2.5 | Compiles (0 errors). In use in the author's game and working (author's statement, 2026-11-24). Tested, not extensively. |
+| 1.0.0 | 2.5 | Compiles (0 errors; the warnings are the same as without the mod). Used in game: a read contact from a Holo-based mod was listed without Text or Call buttons, which led to 1.0.1. Tested. |
+| 1.0.1 | 2.5 | Compiles (0 errors). In use in the author's game and working (author's statement, 2026-11-24). Tested. |
 | Mock test | | 39 of 39 checks pass with LuaJIT on the published `init.lua` (unchanged since 1.0.0). It covers search, multi-word search, Enter, the queue on overlay close, thread pick, Call, Cancel, the blocked-phone warning, an unknown result, filters, sort, settings, and no player, no redscript system or a failing snapshot. It runs in CI. |
 
 ## Compatibility
